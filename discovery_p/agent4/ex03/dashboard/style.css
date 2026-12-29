@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: #f4f7f8; color: #1a1a1a; line-height: 1.6; }
+.site-header { background: #101820; color: #fff; text-align: center; padding: 48px 16px; border-bottom: 5px solid #00babc; }
+.your-name { color: #00babc; font-weight: bold; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+h2 { margin: 24px 0 16px; }
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+.skill, .tool-card { background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.skill.mine { border-left: 4px solid #00babc; }
+.tool-card { border-top: 4px solid #00babc; min-width: 0; }
+.tool-number { color: #007f81; font-size: .8rem; font-weight: bold; text-transform: uppercase; }
+.tool-output { margin-top: 14px; padding: 12px; background: #f4f7f8; border-radius: 8px; overflow-x: auto; }
+.tool-output pre { font-family: inherit; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+td { border: 1px solid #cfd8dc; }
+.empty-state { color: #777; font-style: italic; }
+footer { text-align: center; padding: 24px; color: #777; }
